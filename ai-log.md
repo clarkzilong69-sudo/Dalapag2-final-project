@@ -41,10 +41,30 @@ EXAMPLE:
 Minimum of 5 meaningful AI logs.
 -->
 
-## Entry 1: [Date]
-- **User story:**
-- **What I asked:**
-- **What the AI suggested:**
-- **What I changed or rejected, and why:**
-- **How I tested it:**
-- **What I learned:**
+
+## Project Title
+Campus Study Space Guide
+
+## AI Tool Used
+ChatGPT
+
+## Purpose of AI Assistance
+
+AI assistance was used during the development of the project for guidance, code suggestions, debugging, and explanations of front-end development concepts.
+
+## Areas Where AI Assisted
+
+1. HTML structure and webpage organization.
+2. CSS styling and responsive design.
+3. JavaScript functionality for searching and filtering.
+4. Study space details modal implementation.
+5. Favorites functionality using LocalStorage.
+6. Light/Dark Mode implementation.
+7. Documentation and project organization.
+
+## Developer's Responsibility
+
+The developer reviewed, tested, and modified the generated code to understand how the website works and ensure that the features meet the project requirements.
+
+## AI Tool
+ChatGPT

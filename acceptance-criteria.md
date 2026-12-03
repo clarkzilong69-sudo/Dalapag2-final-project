@@ -19,18 +19,33 @@ Example:
 AC - Acceptance Criteria
 -->
 
-### Feature: 
-US1:
-- AC1.1: 
-- AC1.2: 
 
-### Feature: 
-US2:
-- AC2.1: 
-- AC2.2: 
+# Acceptance Criteria
 
-### Feature: 
-US3:
-- AC3.1: 
-- AC3.2: 
+## Feature 1: Search and Filter Directory
 
+- AC1: When I enter a keyword in the search bar, only matching study spaces are displayed.
+- AC2: When I select filters for noise level, seating capacity, facilities, or operating hours, the list updates to show only spaces matching all selected criteria.
+- AC3: When no study spaces match my search or filter criteria, a "No matching study spaces found" message is displayed.
+
+## Feature 2: Study Space Details Modal
+
+- AC1: When I click on a study space in the directory, a modal opens displaying its noise level, seating capacity, facilities, and operating hours.
+- AC2: When I click the close button or press Escape while the modal is open, the modal closes.
+- AC3: When I open the modal on a mobile screen, all details and buttons fit within the viewport without overflowing.
+
+## Feature 3: Favorites
+
+- AC1: When I click the Favorite button on a study space card or modal, the space is added to my Favorites list.
+- AC2: When I click the Favorite button on an already-favorited study space, it is removed from the list.
+- AC3: When I open the Favorites view or refresh the page, my saved favorite study spaces remain listed.
+
+## Feature 4: Light/Dark Mode
+
+- AC1: When I click the theme button, the website switches between light and dark mode.
+- AC2: When I refresh the page, the selected theme remains saved.
+
+## Feature 5: Responsive Navigation
+
+- AC1: The navigation links are accessible on desktop and mobile screens.
+- AC2: Navigation elements adjust to different screen sizes.

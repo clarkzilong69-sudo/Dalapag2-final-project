@@ -1,40 +1,34 @@
+
 # User Stories
-<!--
-A user story describes ONE thing a user wants to do, from their point of view.
-Write 3–5 stories using this format:
 
-As a [type of user], I want to [do something] so that [I get this benefit].
+## Project: Campus Study Space Guide
 
-Tips:
-- Give each story an ID (US1, US2...). You'll use these IDs in acceptance-criteria.md.
-- One action per story. If you see "and" in the middle, split it into two stories.
-- The "so that" part is the reason. If you can't think of one, you may not need that feature.
-- Put your most important story first. That's the one you'll build first.
+### Feature 1: Search and Filter Directory
 
-Example:
-US1: As a customer, I want to see today's menu with prices so that I can decide what to order.
+**User Story:**
 
-US - User Story
--->
+As a student, I want to search and filter campus study spaces by noise level, seating capacity, facilities, and operating hours, so that I can quickly find a study location that fits my specific needs.
 
-### Feature: 
-US1:
+### Feature 2: Study Space Details Modal
 
-US2:
+**User Story:**
 
-US3:
+As a student, I want to open a details pop-up modal for a specific study space, so that I can review its full information before deciding to go there.
 
-### Feature: 
-US1:
+### Feature 3: Favorites
 
-US2:
+**User Story:**
 
-US3:
+As a student, I want to save and view my preferred study spaces in a Favorites list, so that I can quickly revisit the locations I like best without searching for them again.
 
-### Feature:
-US1:
+### Feature 4: Light/Dark Mode
 
-US2:
+**User Story:**
 
-US3:
+As a student, I want to switch between light and dark mode, so that I can choose a comfortable appearance while using the website.
 
+### Feature 5: Responsive Navigation
+
+**User Story:**
+
+As a student, I want to navigate the website easily on different devices, so that I can access the study space guide using a smartphone, tablet, or computer.

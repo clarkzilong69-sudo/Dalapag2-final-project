@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Spaces | Campus Study Space Guide</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-page">
+
+    <header class="app-header">
+        <a href="index.html" class="logo">
+            <span>📚</span> Campus Study Space Guide
+        </a>
+
+        <nav class="app-nav">
+            <button class="nav-link active" id="spacesNav" onclick="showView('spaces')">
+                Study Spaces
+            </button>
+
+            <button class="nav-link" id="favoritesNav" onclick="showView('favorites')">
+                ❤️ Favorites
+                <span id="favoriteCount">0</span>
+            </button>
+
+            <button class="theme-button" id="themeToggle" aria-label="Toggle dark mode">
+                🌙
+            </button>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="dashboard-heading">
+            <div>
+                <span class="section-tag">CAMPUS DIRECTORY</span>
+                <h1 id="viewTitle">Find Your Study Space</h1>
+                <p id="viewDescription">
+                    Discover a comfortable place that matches your study needs.
+                </p>
+            </div>
+        </section>
+
+        <section class="search-section" id="searchSection">
+            <div class="search-box">
+                <span>🔍</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search study spaces..."
+                >
+            </div>
+
+            <div class="filter-container">
+
+                <div class="filter-group">
+                    <label for="noiseFilter">Noise Level</label>
+                    <select id="noiseFilter">
+                        <option value="">All Noise Levels</option>
+                        <option value="Quiet">Quiet</option>
+                        <option value="Moderate">Moderate</option>
+                        <option value="Loud">Loud</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="capacityFilter">Seating Capacity</label>
+                    <select id="capacityFilter">
+                        <option value="">Any Capacity</option>
+                        <option value="small">Small (1-5)</option>
+                        <option value="medium">Medium (6-15)</option>
+                        <option value="large">Large (16+)</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="hoursFilter">Operating Hours</label>
+                    <select id="hoursFilter">
+                        <option value="">All Hours</option>
+                        <option value="Morning">Morning</option>
+                        <option value="Afternoon">Afternoon</option>
+                        <option value="Full Day">Full Day</option>
+                    </select>
+                </div>
+
+                <button class="reset-button" id="resetFilters">
+                    Reset Filters
+                </button>
+
+            </div>
+
+            <div class="amenity-filters">
+                <label>
+                    <input type="checkbox" id="wifiFilter">
+                    Wi-Fi Available
+                </label>
+
+                <label>
+                    <input type="checkbox" id="outletFilter">
+                    Power Outlets
+                </label>
+
+                <label>
+                    <input type="checkbox" id="seatingFilter">
+                    Comfortable Seating
+                </label>
+            </div>
+        </section>
+
+        <section class="directory-section">
+
+            <div class="results-heading">
+                <h2 id="resultsTitle">Available Study Spaces</h2>
+                <span id="resultsCount">0 spaces found</span>
+            </div>
+
+            <div class="space-grid" id="spaceGrid"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <span>🔎</span>
+                <h3>No matching study spaces found</h3>
+                <p>Try changing your search or filter settings.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="modal-overlay" id="detailsModal" hidden>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+            <button class="modal-close" id="closeModal" aria-label="Close modal">
+                &times;
+            </button>
+
+            <div class="modal-icon" id="modalIcon">📚</div>
+
+            <span class="section-tag">STUDY SPACE DETAILS</span>
+
+            <h2 id="modalTitle">Study Space Name</h2>
+            <p id="modalDescription"></p>
+
+            <div class="modal-details">
+                <div>
+                    <span>🔊 Noise Level</span>
+                    <strong id="modalNoise"></strong>
+                </div>
+
+                <div>
+                    <span>🪑 Seating Capacity</span>
+                    <strong id="modalCapacity"></strong>
+                </div>
+
+                <div>
+                    <span>🕒 Operating Hours</span>
+                    <strong id="modalHours"></strong>
+                </div>
+
+                <div>
+                    <span>📍 Location</span>
+                    <strong id="modalLocation"></strong>
+                </div>
+            </div>
+
+            <div class="modal-amenities">
+                <h3>Available Facilities</h3>
+                <div id="modalAmenities"></div>
+            </div>
+
+            <button class="primary-button modal-favorite" id="modalFavorite">
+                ❤️ Add to Favorites
+            </button>
+
+        </div>
+    </div>
+
+    <footer class="app-footer">
+        <p>© 2026 Campus Study Space Guide | IT23B</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
