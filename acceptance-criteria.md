@@ -24,7 +24,7 @@ AC - Acceptance Criteria
 
 ## Feature 1: Search and Filter Directory
 
-- AC1: When I enter a keyword in the search bar, only matching study spaces are displayed.
+- AC1:  When I enter a keyword in the search bar on the directory page, only matching study spaces are displayed
 - AC2: When I select filters for noise level, seating capacity, facilities, or operating hours, the list updates to show only spaces matching all selected criteria.
 - AC3: When no study spaces match my search or filter criteria, a "No matching study spaces found" message is displayed.
 
