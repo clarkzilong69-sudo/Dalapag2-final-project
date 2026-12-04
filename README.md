@@ -17,11 +17,11 @@ The website provides information about study spaces, including noise levels, sea
 
 ## Main Features
 
-1. Search and Filter Directory
-2. Study Space Details Modal
-3. Favorites
-4. Light/Dark Mode
-5. Responsive Navigation
+1. *Search and Filter Directory* – Allows students to search and filter study spaces based on their preferences.
+2. *Study Space Details Modal* – Displays important information about each study space.
+3. *Favorites* – Allows users to save their preferred study spaces.
+4. *Responsive Navigation* – Provides easy navigation throughout the website.
+5. *Light/Dark Mode* – Allows users to switch between light and dark themes.
 
 ## Technologies Used
 
@@ -32,6 +32,7 @@ The website provides information about study spaces, including noise levels, sea
 
 ## Project Structure
 
+text
 Campus-Study-Space-Guide/
 │
 ├── index.html
@@ -48,7 +49,7 @@ Campus-Study-Space-Guide/
 1. Download or clone the project.
 2. Open the project folder in Visual Studio Code.
 3. Open index.html using a web browser.
-4. Click Explore Study Spaces to access the application.
+4. Click *Explore Study Spaces* to access the application.
 
 ## Target Audience
 
@@ -59,9 +60,9 @@ Campus-Study-Space-Guide/
 
 This project focuses on front-end development using sample study space data. It does not require a back-end system or database.
 
-## Developers
+## Developer
 
-Clark Austin Dalapag
+*Clark Austin Dalapag*
 
 Section: IT23B
 
